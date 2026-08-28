@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DevScale Solutions — Modern WordPress Websites That Grow Your Business</title>
+<meta name="description" content="DevScale Solutions designs and builds custom WordPress websites, WooCommerce stores and landing pages that are fast, mobile-friendly and SEO-ready.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div class="loader" id="loader">
+  <div class="loader-mark"><img src="assets/icon-mark-square.png" alt="" class="loader-logo"></div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Cursor glow (desktop only) -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Noise overlay -->
+<div class="noise"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark brand-mark--logo"><img src="assets/icon-mark-square.png" alt="DevScale Solutions logo"></span>
+      <span class="brand-name">DevScale<em>Solutions</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" data-nav>About</a>
+      <a href="#services" data-nav>Services</a>
+      <a href="#work" data-nav>Work</a>
+      <a href="#process" data-nav>Process</a>
+      <a href="#pricing" data-nav>Pricing</a>
+      <a href="#faq" data-nav>FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-ghost btn-sm">Start Your Project</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" data-nav>About</a>
+  <a href="#services" data-nav>Services</a>
+  <a href="#work" data-nav>Work</a>
+  <a href="#process" data-nav>Process</a>
+  <a href="#pricing" data-nav>Pricing</a>
+  <a href="#faq" data-nav>FAQ</a>
+  <a href="#contact" class="btn btn-primary" data-nav>Start Your Project</a>
+</div>
+
+<main id="top">
+
+  <!-- 1. HERO -->
+  <section class="hero" id="hero">
+    <canvas id="particles"></canvas>
+    <div class="hero-grid"></div>
+    <div class="hero-aurora"></div>
+    <div class="hero-inner">
+      <div class="eyebrow reveal" data-reveal>
+        <span class="eyebrow-dot"></span> WordPress Web Design Studio
+      </div>
+      <h1 class="hero-title reveal" data-reveal>
+        We design <span class="grad-text">WordPress websites</span> that help your business grow
+      </h1>
+      <p class="hero-sub reveal" data-reveal>
+        DevScale Solutions builds custom, modern WordPress websites and WooCommerce stores —
+        fast, mobile-responsive and SEO-friendly from day one. From business sites to portfolios,
+        landing pages, and even wedding, birthday and proposal websites, every build is designed
+        around your brand and engineered to convert.
+      </p>
+      <div class="hero-actions reveal" data-reveal>
+        <a href="#contact" class="btn btn-primary btn-lg magnetic">
+          <span>Start Your Project</span>
+        </a>
+        <a href="#work" class="btn btn-outline btn-lg magnetic">
+          <span>View Portfolio</span>
+        </a>
+      </div>
+      <div class="hero-meta reveal" data-reveal>
+        <div class="meta-item"><strong>WP</strong><span>WordPress specialists</span></div>
+        <div class="meta-sep"></div>
+        <div class="meta-item"><strong>100%</strong><span>Mobile responsive</span></div>
+        <div class="meta-sep"></div>
+        <div class="meta-item"><strong>5.0</strong><span>Average rating</span></div>
+      </div>
+    </div>
+    <div class="scroll-cue">
+      <span>Scroll</span>
+      <div class="scroll-cue-line"></div>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT -->
+  <section class="about" id="about">
+    <div class="section-inner about-grid">
+      <div class="about-copy reveal" data-reveal>
+        <span class="section-eyebrow">01 · About Us</span>
+        <h2 class="section-title">A studio obsessed with <span class="grad-text">craft</span>, not just output</h2>
+        <p class="section-lead">
+          DevScale Solutions is a creative web design agency specializing in modern WordPress websites.
+          With 5+ years of experience, we pair professional design with a customer-focused approach to
+          deliver affordable, high-quality websites for businesses that want to stand out online.
+        </p>
+        <div class="about-points">
+          <div class="about-point"><span class="point-num">Who we are</span><p>A creative WordPress agency blending modern UI/UX with 5+ years of hands-on design and development experience.</p></div>
+          <div class="about-point"><span class="point-num">Our mission</span><p>Help businesses succeed online with beautiful, high-performing websites that are easy to manage and built to last.</p></div>
+          <div class="about-point"><span class="point-num">Our vision</span><p>Become a trusted digital partner for businesses everywhere, delivering high-quality web experiences at every stage of growth.</p></div>
+        </div>
+      </div>
+      <div class="about-cards reveal" data-reveal>
+        <div class="glass-card float-card card-1">
+          <span class="card-icon">◆</span>
+          <h3>Custom-built, not templated</h3>
+          <p>Every WordPress site is designed around your brand — no generic theme look-and-feel.</p>
+        </div>
+        <div class="glass-card float-card card-2">
+          <span class="card-icon">◇</span>
+          <h3>Modern UI/UX</h3>
+          <p>Clean, on-trend design paired with intuitive navigation that keeps visitors engaged.</p>
+        </div>
+        <div class="glass-card float-card card-3">
+          <span class="card-icon">△</span>
+          <h3>5+ years experience</h3>
+          <p>A proven process refined across dozens of WordPress builds for businesses and individuals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SERVICES -->
+  <section class="services" id="services">
+    <div class="section-inner">
+      <div class="section-head reveal" data-reveal>
+        <span class="section-eyebrow">02 · Services</span>
+        <h2 class="section-title">Everything you need to <span class="grad-text">go live</span></h2>
+        <p class="section-lead">WordPress websites for every kind of business — and every kind of milestone.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal" data-reveal>
+          <div class="service-icon">✦</div>
+          <h3>WordPress Website Development</h3>
+          <p>Custom-designed, fully managed WordPress sites built on clean, maintainable code.</p>
+        </div>
+        <div class="service-card reveal" data-reveal>
+          <div class="service-icon">▤</div>
+          <h3>WooCommerce eCommerce Stores</h3>
+          <p>Full-featured online stores with secure checkout, inventory and payment integration.</p>
+        </div>
+        <div class="service-card reveal" data-reveal>
+          <div class="service-icon">▣</div>
+          <h3>Business Websites</h3>
+          <p>Professional, credibility-building sites that turn visitors into customers.</p>
+        </div>
+        <div class="service-card reveal" data-reveal>
+          <div class="service-icon">◈</div>
+          <h3>Portfolio Websites</h3>
+          <p>Showcase-focused sites that put your work front and center, beautifully presented.</p>
+        </div>
+        <div class="service-card reveal" data-reveal>
+          <div class="service-icon">◫</div>
+          <h3>Landing Pages</h3>
+          <p>High-conversion, single-purpose pages built for campaigns, launches and offers.</p>
+        </div>
+        <div class="service-card reveal" data-reveal>
+          <div class="service-icon">✧</div>
+          <h3>Wedding Invitation Websites</h3>
+          <p>Elegant, personalized wedding sites with RSVPs, galleries and event details.</p>
+        </div>
+        <div class="service-card reveal" data-reveal>
+          <div class="service-icon">✷</div>
+          <h3>Birthday Websites</h3>
+          <p>Fun, custom celebration pages to mark milestone birthdays in style.</p>
+        </div>
+        <div class="service-card reveal" data-reveal>
+          <div class="service-icon">◎</div>
+          <h3>Proposal Websites</h3>
+          <p>A memorable, personal website to help pop the question in an unforgettable way.</p>
+        </div>
+        <div class="service-card reveal" data-reveal>
+          <div class="service-icon">⬡</div>
+          <h3>Mobile Responsive Optimization</h3>
+          <p>Tuning existing sites to look and perform flawlessly on every screen size.</p>
+        </div>
+        <div class="service-card reveal" data-reveal>
+          <div class="service-icon">☁</div>
+          <h3>Website Redesign</h3>
+          <p>Modernizing outdated sites with a fresh design, faster performance and better UX.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. WHY CHOOSE -->
+  <section class="why">
+    <div class="section-inner why-grid">
+      <div class="why-copy reveal" data-reveal>
+        <span class="section-eyebrow">03 · Why DevScale</span>
+        <h2 class="section-title">Built different, <span class="grad-text">delivered on time</span></h2>
+        <p class="section-lead">
+          We combine WordPress expertise with tight process — no bloated teams, no missed deadlines,
+          no compromises on quality.
+        </p>
+      </div>
+      <div class="why-list">
+        <div class="why-item reveal" data-reveal><span class="why-check">✔</span><div><h4>WordPress Expertise</h4><p>Years of hands-on experience across themes, plugins and custom builds.</p></div></div>
+        <div class="why-item reveal" data-reveal><span class="why-check">✔</span><div><h4>Modern Design</h4><p>On-trend, professional visuals that make your business look established.</p></div></div>
+        <div class="why-item reveal" data-reveal><span class="why-check">✔</span><div><h4>Fast Delivery</h4><p>Sprint-based delivery with regular updates, not quarterly surprises.</p></div></div>
+        <div class="why-item reveal" data-reveal><span class="why-check">✔</span><div><h4>Mobile Responsive</h4><p>Pixel-perfect across mobile, tablet, laptop and ultra-wide displays.</p></div></div>
+        <div class="why-item reveal" data-reveal><span class="why-check">✔</span><div><h4>SEO-Friendly</h4><p>Clean markup and on-page SEO baked in from the very first build.</p></div></div>
+        <div class="why-item reveal" data-reveal><span class="why-check">✔</span><div><h4>Affordable Pricing</h4><p>Transparent, startup-friendly pricing with no hidden fees.</p></div></div>
+        <div class="why-item reveal" data-reveal><span class="why-check">✔</span><div><h4>Ongoing Support</h4><p>We stay on after launch to keep your site running smoothly.</p></div></div>
+        <div class="why-item reveal" data-reveal><span class="why-check">✔</span><div><h4>Customer Satisfaction</h4><p>A collaborative process that keeps you involved at every step.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PORTFOLIO -->
+  <section class="portfolio" id="work">
+    <div class="section-inner">
+      <div class="section-head reveal" data-reveal>
+        <span class="section-eyebrow">04 · Selected Work</span>
+        <h2 class="section-title">Websites we're <span class="grad-text">proud of</span></h2>
+      </div>
+      <div class="portfolio-grid">
+        <article class="port-card port-tall reveal" data-reveal style="--pg1:#6366F1; --pg2:#8B5CF6;">
+          <div class="port-media"><span class="port-tag">Business</span></div>
+          <div class="port-body">
+            <h3>Northline Consulting</h3>
+            <p>A clean, credibility-first business website with integrated booking and lead capture.</p>
+            <div class="port-links"><a href="#">Visit Website →</a></div>
+          </div>
+        </article>
+        <article class="port-card reveal" data-reveal style="--pg1:#06B6D4; --pg2:#6366F1;">
+          <div class="port-media"><span class="port-tag">WooCommerce</span></div>
+          <div class="port-body">
+            <h3>Aureli Storefront</h3>
+            <p>A WooCommerce store with fast product pages and a smooth, simple checkout.</p>
+            <div class="port-links"><a href="#">Visit Website →</a></div>
+          </div>
+        </article>
+        <article class="port-card reveal" data-reveal style="--pg1:#8B5CF6; --pg2:#06B6D4;">
+          <div class="port-media"><span class="port-tag">Wedding</span></div>
+          <div class="port-body">
+            <h3>Mia &amp; Daniel Wedding</h3>
+            <p>An elegant wedding invitation website with RSVP form, gallery and event schedule.</p>
+            <div class="port-links"><a href="#">Visit Website →</a></div>
+          </div>
+        </article>
+        <article class="port-card port-tall reveal" data-reveal style="--pg1:#06B6D4; --pg2:#8B5CF6;">
+          <div class="port-media"><span class="port-tag">Portfolio</span></div>
+          <div class="port-body">
+            <h3>Framewell Studio</h3>
+            <p>A showcase-driven portfolio site built to put creative work front and center.</p>
+            <div class="port-links"><a href="#">Visit Website →</a></div>
+          </div>
+        </article>
+        <article class="port-card reveal" data-reveal style="--pg1:#6366F1; --pg2:#06B6D4;">
+          <div class="port-media"><span class="port-tag">Landing Page</span></div>
+          <div class="port-body">
+            <h3>Orbit Fitness Launch</h3>
+            <p>A high-conversion landing page built to support a product launch campaign.</p>
+            <div class="port-links"><a href="#">Visit Website →</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. PROCESS -->
+  <section class="process" id="process">
+    <div class="section-inner">
+      <div class="section-head reveal" data-reveal>
+        <span class="section-eyebrow">05 · How We Work</span>
+        <h2 class="section-title">A process built for <span class="grad-text">momentum</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <div class="timeline-item reveal" data-reveal><span class="tl-num">01</span><div><h4>Consultation</h4><p>We learn about your business, goals and audience to shape the right approach.</p></div></div>
+        <div class="timeline-item reveal" data-reveal><span class="tl-num">02</span><div><h4>Planning</h4><p>Scope, sitemap and timeline agreed upfront so there are no surprises later.</p></div></div>
+        <div class="timeline-item reveal" data-reveal><span class="tl-num">03</span><div><h4>Wireframe &amp; Design (Figma)</h4><p>Layouts and visuals designed in Figma and refined with your feedback before build.</p></div></div>
+        <div class="timeline-item reveal" data-reveal><span class="tl-num">04</span><div><h4>WordPress Development</h4><p>Your design is built in WordPress with clean, maintainable, well-structured code.</p></div></div>
+        <div class="timeline-item reveal" data-reveal><span class="tl-num">05</span><div><h4>Testing &amp; Optimization</h4><p>Cross-device testing, speed tuning and SEO checks before anything goes live.</p></div></div>
+        <div class="timeline-item reveal" data-reveal><span class="tl-num">06</span><div><h4>Launch &amp; Support</h4><p>We handle launch day and stay on hand for support after your site is live.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. STATS -->
+  <section class="stats">
+    <div class="section-inner stats-grid">
+      <div class="stat-item reveal" data-reveal><span class="stat-num" data-count="60" data-suffix="+">0</span><span class="stat-label">Websites Launched</span></div>
+      <div class="stat-item reveal" data-reveal><span class="stat-num" data-count="95" data-suffix="%">0</span><span class="stat-label">Client Satisfaction</span></div>
+      <div class="stat-item reveal" data-reveal><span class="stat-num" data-count="30" data-suffix="+">0</span><span class="stat-label">Happy Clients</span></div>
+      <div class="stat-item reveal" data-reveal><span class="stat-num" data-count="5" data-suffix="+">0</span><span class="stat-label">Years Experience</span></div>
+    </div>
+  </section>
+
+  <!-- 9. TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-inner">
+      <div class="section-head reveal" data-reveal>
+        <span class="section-eyebrow">06 · Testimonials</span>
+        <h2 class="section-title">Clients who <span class="grad-text">came back</span></h2>
+      </div>
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"[Placeholder review] DevScale rebuilt our website on WordPress and it's never been faster or easier to update ourselves."</p>
+          <div class="testi-person"><span class="testi-avatar">MK</span><div><strong>Maya Kessler</strong><span>Owner, Northline Consulting — placeholder</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"[Placeholder review] Our WooCommerce store looks incredible and orders have grown every month since launch."</p>
+          <div class="testi-person"><span class="testi-avatar">RP</span><div><strong>Rohan Patel</strong><span>Founder, Aureli — placeholder</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"[Placeholder review] They designed our wedding website and it was exactly the elegant, personal touch we wanted."</p>
+          <div class="testi-person"><span class="testi-avatar">SO</span><div><strong>Sofia Ortega</strong><span>Client — placeholder</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"[Placeholder review] Professional, responsive and genuinely easy to work with from consultation through launch."</p>
+          <div class="testi-person"><span class="testi-avatar">JT</span><div><strong>James Turner</strong><span>Founder, Framewell Studio — placeholder</span></div></div>
+        </div>
+      </div>
+      <div class="testi-dots" id="testiDots"></div>
+    </div>
+  </section>
+
+  <!-- 10. TECHNOLOGIES -->
+  <section class="tech">
+    <div class="section-inner">
+      <div class="section-head reveal" data-reveal>
+        <span class="section-eyebrow">07 · Our Stack</span>
+        <h2 class="section-title">Tools we <span class="grad-text">trust in production</span></h2>
+      </div>
+      <div class="tech-grid">
+        <span class="tech-chip reveal" data-reveal>WordPress</span>
+        <span class="tech-chip reveal" data-reveal>WooCommerce</span>
+        <span class="tech-chip reveal" data-reveal>Elementor</span>
+        <span class="tech-chip reveal" data-reveal>WPForms</span>
+        <span class="tech-chip reveal" data-reveal>Contact Form 7</span>
+        <span class="tech-chip reveal" data-reveal>Rank Math SEO</span>
+        <span class="tech-chip reveal" data-reveal>Yoast SEO</span>
+        <span class="tech-chip reveal" data-reveal>Figma</span>
+        <span class="tech-chip reveal" data-reveal>Adobe Photoshop</span>
+        <span class="tech-chip reveal" data-reveal>LiteSpeed Cache</span>
+        <span class="tech-chip reveal" data-reveal>Wordfence Security</span>
+        <span class="tech-chip reveal" data-reveal>WP Rocket</span>
+        <span class="tech-chip reveal" data-reveal>ACF</span>
+        <span class="tech-chip reveal" data-reveal>Crocoblock</span>
+        <span class="tech-chip reveal" data-reveal>Cloudflare</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="section-inner">
+      <div class="section-head reveal" data-reveal>
+        <span class="section-eyebrow">08 · Pricing</span>
+        <h2 class="section-title">Plans that <span class="grad-text">scale with you</span></h2>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card reveal" data-reveal>
+          <h3>Starter</h3>
+          <p class="price-desc">For landing pages and MVPs that need to launch fast.</p>
+          <div class="price-amount">$2,500<span>/project</span></div>
+          <ul class="price-list">
+            <li>Up to 5 pages</li>
+            <li>Responsive design</li>
+            <li>Basic SEO setup</li>
+            <li>2 weeks delivery</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">Get Started</a>
+        </div>
+        <div class="price-card price-featured reveal" data-reveal>
+          <span class="price-badge">Recommended</span>
+          <h3>Professional</h3>
+          <p class="price-desc">For growing products that need full-stack engineering.</p>
+          <div class="price-amount">$7,500<span>/project</span></div>
+          <ul class="price-list">
+            <li>Full web app or platform</li>
+            <li>Custom backend &amp; database</li>
+            <li>Advanced SEO &amp; performance</li>
+            <li>6–8 weeks delivery</li>
+            <li>30 days post-launch support</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-block">Get Started</a>
+        </div>
+        <div class="price-card reveal" data-reveal>
+          <h3>Enterprise</h3>
+          <p class="price-desc">For complex products, integrations and ongoing partnership.</p>
+          <div class="price-amount">Custom<span>/quote</span></div>
+          <ul class="price-list">
+            <li>Dedicated product pod</li>
+            <li>AI &amp; systems integration</li>
+            <li>SLA-backed support</li>
+            <li>Ongoing roadmap partnership</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">Talk to Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. FAQ -->
+  <section class="faq" id="faq">
+    <div class="section-inner faq-grid">
+      <div class="faq-head reveal" data-reveal>
+        <span class="section-eyebrow">09 · FAQ</span>
+        <h2 class="section-title">Questions, <span class="grad-text">answered</span></h2>
+        <p class="section-lead">Can't find what you're looking for? <a href="#contact">Reach out</a> and we'll get back within a day.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal" data-reveal>
+          <button class="faq-q">Why should I choose WordPress? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>WordPress powers over 40% of websites worldwide. It offers easy content management, strong security when properly maintained, deep customization, SEO-friendly foundations, thousands of plugins, and it scales cost-effectively as your business grows.</p></div>
+        </div>
+        <div class="faq-item reveal" data-reveal>
+          <button class="faq-q">How long does a website take? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Landing pages and simple sites typically take 1–2 weeks. Business websites and WooCommerce stores usually take 3–6 weeks depending on scope, which we confirm during the consultation.</p></div>
+        </div>
+        <div class="faq-item reveal" data-reveal>
+          <button class="faq-q">Do you provide hosting? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>We can recommend and help set up reliable WordPress hosting, or work with hosting you already have in place.</p></div>
+        </div>
+        <div class="faq-item reveal" data-reveal>
+          <button class="faq-q">Can I edit my own website? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes — every site is built on WordPress's easy-to-use editor, and we provide a short walkthrough so you're comfortable making updates yourself.</p></div>
+        </div>
+        <div class="faq-item reveal" data-reveal>
+          <button class="faq-q">Will my website work on mobile? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Every site we build is fully responsive and tested across phones, tablets and desktops before launch.</p></div>
+        </div>
+        <div class="faq-item reveal" data-reveal>
+          <button class="faq-q">Do you provide maintenance? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes — we offer ongoing maintenance covering updates, backups and security monitoring so your site keeps running smoothly.</p></div>
+        </div>
+        <div class="faq-item reveal" data-reveal>
+          <button class="faq-q">Can you redesign an existing website? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Absolutely — we regularly modernize outdated sites with a fresh design, faster performance and improved mobile experience.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-inner contact-grid">
+      <div class="contact-copy reveal" data-reveal>
+        <span class="section-eyebrow">10 · Start a Project</span>
+        <h2 class="section-title">Let's build your <span class="grad-text">dream website</span></h2>
+        <p class="section-lead">Tell us about your project and we'll help you bring it to life. We reply within one business day with next steps.</p>
+        <div class="contact-info">
+          <div><strong>Email</strong><span>hello@devscalesolutions.com</span></div>
+          <div><strong>Phone</strong><span>+1 (555) 019-2044</span></div>
+          <div><strong>Studio</strong><span>Remote-first, worldwide</span></div>
+        </div>
+      </div>
+      <form class="contact-form reveal" data-reveal id="contactForm" novalidate>
+        <div class="field">
+          <input type="text" id="f-name" name="name" placeholder=" " required>
+          <label for="f-name">Full name</label>
+          <span class="field-error">Please enter your name</span>
+        </div>
+        <div class="field">
+          <input type="email" id="f-email" name="email" placeholder=" " required>
+          <label for="f-email">Email address</label>
+          <span class="field-error">Please enter a valid email</span>
+        </div>
+        <div class="field">
+          <input type="tel" id="f-phone" name="phone" placeholder=" ">
+          <label for="f-phone">Phone (optional)</label>
+        </div>
+        <div class="field">
+          <select id="f-type" name="type" required>
+            <option value="" disabled selected hidden></option>
+            <option>WordPress Website</option>
+            <option>WooCommerce Store</option>
+            <option>Landing Page</option>
+            <option>Wedding / Birthday / Proposal Website</option>
+            <option>Website Redesign</option>
+            <option>Other</option>
+          </select>
+          <label for="f-type" class="label-select">Project type</label>
+          <span class="field-error">Please select a project type</span>
+        </div>
+        <div class="field">
+          <select id="f-budget" name="budget" required>
+            <option value="" disabled selected hidden></option>
+            <option>Under $500</option>
+            <option>$500 – $1,500</option>
+            <option>$1,500 – $5,000</option>
+            <option>$5,000+</option>
+          </select>
+          <label for="f-budget" class="label-select">Budget range</label>
+          <span class="field-error">Please select a budget range</span>
+        </div>
+        <div class="field">
+          <textarea id="f-message" name="message" placeholder=" " rows="4" required></textarea>
+          <label for="f-message">Project details</label>
+          <span class="field-error">Tell us a little about the project</span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block magnetic">
+          <span id="submitLabel">Send Project Brief</span>
+        </button>
+        <p class="form-success" id="formSuccess">Thanks — your brief is in. We'll reply within one business day.</p>
+        <p class="form-error" id="formError">Something went wrong sending your message. Please try again or email us directly.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="section-inner footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="brand"><span class="brand-mark brand-mark--logo"><img src="assets/icon-mark-square.png" alt="DevScale Solutions logo"></span><span class="brand-name">DevScale<em>Solutions</em></span></a>
+      <p>A creative WordPress web design studio building fast, modern, affordable websites for businesses and personal milestones alike.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook">Fb</a>
+        <a href="#" aria-label="Instagram">Ig</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="WhatsApp">Wa</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <a href="#services">WordPress Websites</a>
+      <a href="#services">WooCommerce Stores</a>
+      <a href="#services">Landing Pages</a>
+      <a href="#services">Website Redesign</a>
+    </div>
+    <div class="footer-col footer-news">
+      <h5>Newsletter</h5>
+      <p>Occasional notes on web design, WordPress and building online. No spam.</p>
+      <form class="news-form" id="newsForm">
+        <input type="email" placeholder="you@company.com" required>
+        <button type="submit" aria-label="Subscribe">→</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> DevScale Solutions. All rights reserved.</span>
+    <span>Designed &amp; built by the DevScale team.</span>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
